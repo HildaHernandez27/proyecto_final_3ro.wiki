@@ -1,0 +1,2 @@
+Introducción:
+En el presente manual de la farmacia pastillero Cuautepec, se encuentra la organización documentada de dicha farmacia, cuenta con una visión  y misión las cuales ayudan a dar iniciativas positivas a este establecimiento. En este manual se encuentran resumidos los antecedentes, los cuales son el inicio de este local además  ayudara a la obtención de información sobre la organización de Farmacia El Pastillero
