@@ -1,0 +1,3 @@
+Antecedentes
+Este pequeño negocio fue creado en el año 2002 por el C. Ernesto Roldan, el señor Roldan fue el dueño y creador de dicho negocio, pero en el transcurso del año 2006 enfermo, así que se vio obligado a vender su negocio, puesto que este había bajado su venta debido a que ya no invertía capital en la farmacia.
+Tiempo después fue vendido al Contador Humberto Islas Velázquez el cual actualmente es el dueño, donde gracia a la buena inversión y manejo del negocio pudo salir adelante y hasta la fecha sigue operando, sobre la calle Juárez en la Colonia centro en el municipio de Cuautepec de Hinojosa, con el número 103. 
